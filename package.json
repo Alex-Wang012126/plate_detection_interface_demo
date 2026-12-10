@@ -1,0 +1,9 @@
+{
+  "name": "plate-forensics-gradio-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Python 3.10 + Gradio single-sample plate forensics workbench",
+  "scripts": {
+    "dev": "C:\\anaconda3\\envs\\interface\\python.exe app.py"
+  }
+}

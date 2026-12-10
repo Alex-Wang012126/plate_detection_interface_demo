@@ -1,0 +1,11 @@
+# Kimi 会话附件、对话记录与解析中间文件
+_assistant_session/
+
+# Python 本地环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.gradio/
+
+# 本地测试输出
+_test_output/
